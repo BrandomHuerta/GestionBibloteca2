@@ -1,0 +1,1612 @@
+{
+  "Libros": [
+    {
+      "Id": 1,
+      "Titulo": "Cien años de soledad",
+      "Autor": "Gabriel García Márquez",
+      "ISBN": null,
+      "Anio": 1967,
+      "Prestado": false
+    },
+    {
+      "Id": 2,
+      "Titulo": "El amor en los tiempos del cólera",
+      "Autor": "Gabriel García Márquez",
+      "ISBN": null,
+      "Anio": 1985,
+      "Prestado": false
+    },
+    {
+      "Id": 3,
+      "Titulo": "La hojarasca",
+      "Autor": "Gabriel García Márquez",
+      "ISBN": null,
+      "Anio": 1955,
+      "Prestado": false
+    },
+    {
+      "Id": 4,
+      "Titulo": "Crónica de una muerte anunciada",
+      "Autor": "Gabriel García Márquez",
+      "ISBN": null,
+      "Anio": 1981,
+      "Prestado": false
+    },
+    {
+      "Id": 5,
+      "Titulo": "El coronel no tiene quien le escriba",
+      "Autor": "Gabriel García Márquez",
+      "ISBN": null,
+      "Anio": 1961,
+      "Prestado": false
+    },
+    {
+      "Id": 6,
+      "Titulo": "1984",
+      "Autor": "George Orwell",
+      "ISBN": null,
+      "Anio": 1949,
+      "Prestado": false
+    },
+    {
+      "Id": 7,
+      "Titulo": "Rebelión en la granja",
+      "Autor": "George Orwell",
+      "ISBN": null,
+      "Anio": 1945,
+      "Prestado": false
+    },
+    {
+      "Id": 8,
+      "Titulo": "Homenaje a Cataluña",
+      "Autor": "George Orwell",
+      "ISBN": null,
+      "Anio": 1938,
+      "Prestado": false
+    },
+    {
+      "Id": 9,
+      "Titulo": "Fahrenheit 451",
+      "Autor": "Ray Bradbury",
+      "ISBN": null,
+      "Anio": 1953,
+      "Prestado": false
+    },
+    {
+      "Id": 10,
+      "Titulo": "Crónicas marcianas",
+      "Autor": "Ray Bradbury",
+      "ISBN": null,
+      "Anio": 1950,
+      "Prestado": false
+    },
+    {
+      "Id": 11,
+      "Titulo": "El viejo y el mar",
+      "Autor": "Ernest Hemingway",
+      "ISBN": null,
+      "Anio": 1952,
+      "Prestado": false
+    },
+    {
+      "Id": 12,
+      "Titulo": "Por quién doblan las campanas",
+      "Autor": "Ernest Hemingway",
+      "ISBN": null,
+      "Anio": 1940,
+      "Prestado": false
+    },
+    {
+      "Id": 13,
+      "Titulo": "Adiós a las armas",
+      "Autor": "Ernest Hemingway",
+      "ISBN": null,
+      "Anio": 1929,
+      "Prestado": false
+    },
+    {
+      "Id": 14,
+      "Titulo": "Orgullo y prejuicio",
+      "Autor": "Jane Austen",
+      "ISBN": null,
+      "Anio": 1813,
+      "Prestado": false
+    },
+    {
+      "Id": 15,
+      "Titulo": "Sentido y sensibilidad",
+      "Autor": "Jane Austen",
+      "ISBN": null,
+      "Anio": 1811,
+      "Prestado": false
+    },
+    {
+      "Id": 16,
+      "Titulo": "Emma",
+      "Autor": "Jane Austen",
+      "ISBN": null,
+      "Anio": 1815,
+      "Prestado": false
+    },
+    {
+      "Id": 17,
+      "Titulo": "Drácula",
+      "Autor": "Bram Stoker",
+      "ISBN": null,
+      "Anio": 1897,
+      "Prestado": false
+    },
+    {
+      "Id": 18,
+      "Titulo": "Frankenstein",
+      "Autor": "Mary Shelley",
+      "ISBN": null,
+      "Anio": 1818,
+      "Prestado": false
+    },
+    {
+      "Id": 19,
+      "Titulo": "El retrato de Dorian Gray",
+      "Autor": "Oscar Wilde",
+      "ISBN": null,
+      "Anio": 1890,
+      "Prestado": false
+    },
+    {
+      "Id": 20,
+      "Titulo": "El príncipe feliz",
+      "Autor": "Oscar Wilde",
+      "ISBN": null,
+      "Anio": 1888,
+      "Prestado": false
+    },
+    {
+      "Id": 21,
+      "Titulo": "El señor de los anillos: La comunidad del anillo",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1954,
+      "Prestado": false
+    },
+    {
+      "Id": 22,
+      "Titulo": "El señor de los anillos: Las dos torres",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1954,
+      "Prestado": false
+    },
+    {
+      "Id": 23,
+      "Titulo": "El señor de los anillos: El retorno del rey",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1955,
+      "Prestado": false
+    },
+    {
+      "Id": 24,
+      "Titulo": "El hobbit",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1937,
+      "Prestado": false
+    },
+    {
+      "Id": 25,
+      "Titulo": "El Silmarillion",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1977,
+      "Prestado": false
+    },
+    {
+      "Id": 26,
+      "Titulo": "Harry Potter y la piedra filosofal",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 1997,
+      "Prestado": false
+    },
+    {
+      "Id": 27,
+      "Titulo": "Harry Potter y la cámara secreta",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 1998,
+      "Prestado": false
+    },
+    {
+      "Id": 28,
+      "Titulo": "Harry Potter y el prisionero de Azkaban",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 1999,
+      "Prestado": false
+    },
+    {
+      "Id": 29,
+      "Titulo": "Harry Potter y el cáliz de fuego",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2000,
+      "Prestado": false
+    },
+    {
+      "Id": 30,
+      "Titulo": "Harry Potter y la orden del Fénix",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2003,
+      "Prestado": false
+    },
+    {
+      "Id": 31,
+      "Titulo": "Harry Potter y el misterio del príncipe",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2005,
+      "Prestado": false
+    },
+    {
+      "Id": 32,
+      "Titulo": "Harry Potter y las reliquias de la muerte",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2007,
+      "Prestado": false
+    },
+    {
+      "Id": 33,
+      "Titulo": "El alquimista",
+      "Autor": "Paulo Coelho",
+      "ISBN": null,
+      "Anio": 1988,
+      "Prestado": false
+    },
+    {
+      "Id": 34,
+      "Titulo": "Veronika decide morir",
+      "Autor": "Paulo Coelho",
+      "ISBN": null,
+      "Anio": 1998,
+      "Prestado": false
+    },
+    {
+      "Id": 35,
+      "Titulo": "Brida",
+      "Autor": "Paulo Coelho",
+      "ISBN": null,
+      "Anio": 1990,
+      "Prestado": false
+    },
+    {
+      "Id": 36,
+      "Titulo": "Los juegos del hambre",
+      "Autor": "Suzanne Collins",
+      "ISBN": null,
+      "Anio": 2008,
+      "Prestado": false
+    },
+    {
+      "Id": 37,
+      "Titulo": "En llamas",
+      "Autor": "Suzanne Collins",
+      "ISBN": null,
+      "Anio": 2009,
+      "Prestado": false
+    },
+    {
+      "Id": 38,
+      "Titulo": "Sinsajo",
+      "Autor": "Suzanne Collins",
+      "ISBN": null,
+      "Anio": 2010,
+      "Prestado": false
+    },
+    {
+      "Id": 39,
+      "Titulo": "Divergente",
+      "Autor": "Veronica Roth",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 40,
+      "Titulo": "Insurgente",
+      "Autor": "Veronica Roth",
+      "ISBN": null,
+      "Anio": 2012,
+      "Prestado": false
+    },
+    {
+      "Id": 41,
+      "Titulo": "Leal",
+      "Autor": "Veronica Roth",
+      "ISBN": null,
+      "Anio": 2013,
+      "Prestado": false
+    },
+    {
+      "Id": 42,
+      "Titulo": "Percy Jackson y el ladrón del rayo",
+      "Autor": "Rick Riordan",
+      "ISBN": null,
+      "Anio": 2005,
+      "Prestado": false
+    },
+    {
+      "Id": 43,
+      "Titulo": "Percy Jackson y el mar de los monstruos",
+      "Autor": "Rick Riordan",
+      "ISBN": null,
+      "Anio": 2006,
+      "Prestado": false
+    },
+    {
+      "Id": 44,
+      "Titulo": "Percy Jackson y la maldición del titán",
+      "Autor": "Rick Riordan",
+      "ISBN": null,
+      "Anio": 2007,
+      "Prestado": false
+    },
+    {
+      "Id": 45,
+      "Titulo": "La sombra del viento",
+      "Autor": "Carlos Ruiz Zafón",
+      "ISBN": null,
+      "Anio": 2001,
+      "Prestado": false
+    },
+    {
+      "Id": 46,
+      "Titulo": "El juego del ángel",
+      "Autor": "Carlos Ruiz Zafón",
+      "ISBN": null,
+      "Anio": 2008,
+      "Prestado": false
+    },
+    {
+      "Id": 47,
+      "Titulo": "El prisionero del cielo",
+      "Autor": "Carlos Ruiz Zafón",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 48,
+      "Titulo": "It",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 1986,
+      "Prestado": false
+    },
+    {
+      "Id": 49,
+      "Titulo": "El resplandor",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 1977,
+      "Prestado": false
+    },
+    {
+      "Id": 50,
+      "Titulo": "Carrie",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 1974,
+      "Prestado": false
+    },
+    {
+      "Id": 51,
+      "Titulo": "El código Da Vinci",
+      "Autor": "Dan Brown",
+      "ISBN": null,
+      "Anio": 2003,
+      "Prestado": false
+    },
+    {
+      "Id": 52,
+      "Titulo": "Ángeles y demonios",
+      "Autor": "Dan Brown",
+      "ISBN": null,
+      "Anio": 2000,
+      "Prestado": false
+    },
+    {
+      "Id": 53,
+      "Titulo": "Inferno",
+      "Autor": "Dan Brown",
+      "ISBN": null,
+      "Anio": 2013,
+      "Prestado": false
+    },
+    {
+      "Id": 54,
+      "Titulo": "El principito",
+      "Autor": "Antoine de Saint-Exupéry",
+      "ISBN": null,
+      "Anio": 1943,
+      "Prestado": false
+    },
+    {
+      "Id": 55,
+      "Titulo": "Don Quijote de la Mancha",
+      "Autor": "Miguel de Cervantes",
+      "ISBN": null,
+      "Anio": 1605,
+      "Prestado": false
+    },
+    {
+      "Id": 56,
+      "Titulo": "La Galatea",
+      "Autor": "Miguel de Cervantes",
+      "ISBN": null,
+      "Anio": 1585,
+      "Prestado": false
+    },
+    {
+      "Id": 57,
+      "Titulo": "Romeo y Julieta",
+      "Autor": "William Shakespeare",
+      "ISBN": null,
+      "Anio": 1597,
+      "Prestado": false
+    },
+    {
+      "Id": 58,
+      "Titulo": "Hamlet",
+      "Autor": "William Shakespeare",
+      "ISBN": null,
+      "Anio": 1603,
+      "Prestado": false
+    },
+    {
+      "Id": 59,
+      "Titulo": "Macbeth",
+      "Autor": "William Shakespeare",
+      "ISBN": null,
+      "Anio": 1606,
+      "Prestado": false
+    },
+    {
+      "Id": 60,
+      "Titulo": "Matar a un ruiseñor",
+      "Autor": "Harper Lee",
+      "ISBN": null,
+      "Anio": 1960,
+      "Prestado": false
+    },
+    {
+      "Id": 61,
+      "Titulo": "Ve y pon un centinela",
+      "Autor": "Harper Lee",
+      "ISBN": null,
+      "Anio": 2015,
+      "Prestado": false
+    },
+    {
+      "Id": 62,
+      "Titulo": "Crimen y castigo",
+      "Autor": "Fiódor Dostoyevski",
+      "ISBN": null,
+      "Anio": 1866,
+      "Prestado": false
+    },
+    {
+      "Id": 63,
+      "Titulo": "Los hermanos Karamázov",
+      "Autor": "Fiódor Dostoyevski",
+      "ISBN": null,
+      "Anio": 1880,
+      "Prestado": false
+    },
+    {
+      "Id": 64,
+      "Titulo": "Guerra y paz",
+      "Autor": "León Tolstói",
+      "ISBN": null,
+      "Anio": 1869,
+      "Prestado": false
+    },
+    {
+      "Id": 65,
+      "Titulo": "Ana Karenina",
+      "Autor": "León Tolstói",
+      "ISBN": null,
+      "Anio": 1877,
+      "Prestado": false
+    },
+    {
+      "Id": 66,
+      "Titulo": "La metamorfosis",
+      "Autor": "Franz Kafka",
+      "ISBN": null,
+      "Anio": 1915,
+      "Prestado": false
+    },
+    {
+      "Id": 67,
+      "Titulo": "El proceso",
+      "Autor": "Franz Kafka",
+      "ISBN": null,
+      "Anio": 1925,
+      "Prestado": false
+    },
+    {
+      "Id": 68,
+      "Titulo": "El guardián entre el centeno",
+      "Autor": "J.D. Salinger",
+      "ISBN": null,
+      "Anio": 1951,
+      "Prestado": false
+    },
+    {
+      "Id": 69,
+      "Titulo": "Los miserables",
+      "Autor": "Victor Hugo",
+      "ISBN": null,
+      "Anio": 1862,
+      "Prestado": false
+    },
+    {
+      "Id": 70,
+      "Titulo": "El jorobado de Notre Dame",
+      "Autor": "Victor Hugo",
+      "ISBN": null,
+      "Anio": 1831,
+      "Prestado": false
+    },
+    {
+      "Id": 71,
+      "Titulo": "El túnel",
+      "Autor": "Ernesto Sabato",
+      "ISBN": null,
+      "Anio": 1948,
+      "Prestado": false
+    },
+    {
+      "Id": 72,
+      "Titulo": "Pedro Páramo",
+      "Autor": "Juan Rulfo",
+      "ISBN": null,
+      "Anio": 1955,
+      "Prestado": false
+    },
+    {
+      "Id": 73,
+      "Titulo": "Rayuela",
+      "Autor": "Julio Cortázar",
+      "ISBN": null,
+      "Anio": 1963,
+      "Prestado": false
+    },
+    {
+      "Id": 74,
+      "Titulo": "El coronel no tiene quien le escriba",
+      "Autor": "Gabriel García Márquez",
+      "ISBN": null,
+      "Anio": 1961,
+      "Prestado": false
+    },
+    {
+      "Id": 75,
+      "Titulo": "La tregua",
+      "Autor": "Mario Benedetti",
+      "ISBN": null,
+      "Anio": 1960,
+      "Prestado": false
+    },
+    {
+      "Id": 76,
+      "Titulo": "El amor en los tiempos del cólera",
+      "Autor": "Gabriel García Márquez",
+      "ISBN": null,
+      "Anio": 1985,
+      "Prestado": false
+    },
+    {
+      "Id": 77,
+      "Titulo": "La ciudad y los perros",
+      "Autor": "Mario Vargas Llosa",
+      "ISBN": null,
+      "Anio": 1963,
+      "Prestado": false
+    },
+    {
+      "Id": 78,
+      "Titulo": "Conversación en La Catedral",
+      "Autor": "Mario Vargas Llosa",
+      "ISBN": null,
+      "Anio": 1969,
+      "Prestado": false
+    },
+    {
+      "Id": 79,
+      "Titulo": "Aura",
+      "Autor": "Carlos Fuentes",
+      "ISBN": null,
+      "Anio": 1962,
+      "Prestado": false
+    },
+    {
+      "Id": 80,
+      "Titulo": "La región más transparente",
+      "Autor": "Carlos Fuentes",
+      "ISBN": null,
+      "Anio": 1958,
+      "Prestado": false
+    },
+    {
+      "Id": 81,
+      "Titulo": "La muerte de Artemio Cruz",
+      "Autor": "Carlos Fuentes",
+      "ISBN": null,
+      "Anio": 1962,
+      "Prestado": false
+    },
+    {
+      "Id": 82,
+      "Titulo": "Don Quijote de la Mancha",
+      "Autor": "Miguel de Cervantes",
+      "ISBN": null,
+      "Anio": 1605,
+      "Prestado": false
+    },
+    {
+      "Id": 83,
+      "Titulo": "El lazarillo de Tormes",
+      "Autor": "Anónimo",
+      "ISBN": null,
+      "Anio": 1554,
+      "Prestado": false
+    },
+    {
+      "Id": 84,
+      "Titulo": "La Celestina",
+      "Autor": "Fernando de Rojas",
+      "ISBN": null,
+      "Anio": 1499,
+      "Prestado": false
+    },
+    {
+      "Id": 85,
+      "Titulo": "Hamlet",
+      "Autor": "William Shakespeare",
+      "ISBN": null,
+      "Anio": 1603,
+      "Prestado": false
+    },
+    {
+      "Id": 86,
+      "Titulo": "Macbeth",
+      "Autor": "William Shakespeare",
+      "ISBN": null,
+      "Anio": 1606,
+      "Prestado": false
+    },
+    {
+      "Id": 87,
+      "Titulo": "Romeo y Julieta",
+      "Autor": "William Shakespeare",
+      "ISBN": null,
+      "Anio": 1597,
+      "Prestado": false
+    },
+    {
+      "Id": 88,
+      "Titulo": "La Odisea",
+      "Autor": "Homero",
+      "ISBN": null,
+      "Anio": -800,
+      "Prestado": false
+    },
+    {
+      "Id": 89,
+      "Titulo": "La Ilíada",
+      "Autor": "Homero",
+      "ISBN": null,
+      "Anio": -750,
+      "Prestado": false
+    },
+    {
+      "Id": 90,
+      "Titulo": "Crimen y castigo",
+      "Autor": "Fiódor Dostoyevski",
+      "ISBN": null,
+      "Anio": 1866,
+      "Prestado": false
+    },
+    {
+      "Id": 91,
+      "Titulo": "Los hermanos Karamázov",
+      "Autor": "Fiódor Dostoyevski",
+      "ISBN": null,
+      "Anio": 1880,
+      "Prestado": false
+    },
+    {
+      "Id": 92,
+      "Titulo": "Anna Karenina",
+      "Autor": "León Tolstói",
+      "ISBN": null,
+      "Anio": 1877,
+      "Prestado": false
+    },
+    {
+      "Id": 93,
+      "Titulo": "Guerra y paz",
+      "Autor": "León Tolstói",
+      "ISBN": null,
+      "Anio": 1869,
+      "Prestado": false
+    },
+    {
+      "Id": 94,
+      "Titulo": "Madame Bovary",
+      "Autor": "Gustave Flaubert",
+      "ISBN": null,
+      "Anio": 1856,
+      "Prestado": false
+    },
+    {
+      "Id": 95,
+      "Titulo": "El extranjero",
+      "Autor": "Albert Camus",
+      "ISBN": null,
+      "Anio": 1942,
+      "Prestado": false
+    },
+    {
+      "Id": 96,
+      "Titulo": "El principito",
+      "Autor": "Antoine de Saint-Exupéry",
+      "ISBN": null,
+      "Anio": 1943,
+      "Prestado": false
+    },
+    {
+      "Id": 97,
+      "Titulo": "1984",
+      "Autor": "George Orwell",
+      "ISBN": null,
+      "Anio": 1949,
+      "Prestado": false
+    },
+    {
+      "Id": 98,
+      "Titulo": "Rebelión en la granja",
+      "Autor": "George Orwell",
+      "ISBN": null,
+      "Anio": 1945,
+      "Prestado": false
+    },
+    {
+      "Id": 99,
+      "Titulo": "Fahrenheit 451",
+      "Autor": "Ray Bradbury",
+      "ISBN": null,
+      "Anio": 1953,
+      "Prestado": false
+    },
+    {
+      "Id": 100,
+      "Titulo": "Crónicas marcianas",
+      "Autor": "Ray Bradbury",
+      "ISBN": null,
+      "Anio": 1950,
+      "Prestado": false
+    },
+    {
+      "Id": 101,
+      "Titulo": "Dune",
+      "Autor": "Frank Herbert",
+      "ISBN": null,
+      "Anio": 1965,
+      "Prestado": false
+    },
+    {
+      "Id": 102,
+      "Titulo": "Neuromante",
+      "Autor": "William Gibson",
+      "ISBN": null,
+      "Anio": 1984,
+      "Prestado": false
+    },
+    {
+      "Id": 103,
+      "Titulo": "Fundación",
+      "Autor": "Isaac Asimov",
+      "ISBN": null,
+      "Anio": 1951,
+      "Prestado": false
+    },
+    {
+      "Id": 104,
+      "Titulo": "Yo, Robot",
+      "Autor": "Isaac Asimov",
+      "ISBN": null,
+      "Anio": 1950,
+      "Prestado": false
+    },
+    {
+      "Id": 105,
+      "Titulo": "El juego de Ender",
+      "Autor": "Orson Scott Card",
+      "ISBN": null,
+      "Anio": 1985,
+      "Prestado": false
+    },
+    {
+      "Id": 106,
+      "Titulo": "Jurassic Park",
+      "Autor": "Michael Crichton",
+      "ISBN": null,
+      "Anio": 1990,
+      "Prestado": false
+    },
+    {
+      "Id": 107,
+      "Titulo": "El código Da Vinci",
+      "Autor": "Dan Brown",
+      "ISBN": null,
+      "Anio": 2003,
+      "Prestado": false
+    },
+    {
+      "Id": 108,
+      "Titulo": "Ángeles y demonios",
+      "Autor": "Dan Brown",
+      "ISBN": null,
+      "Anio": 2000,
+      "Prestado": false
+    },
+    {
+      "Id": 109,
+      "Titulo": "El alquimista",
+      "Autor": "Paulo Coelho",
+      "ISBN": null,
+      "Anio": 1988,
+      "Prestado": false
+    },
+    {
+      "Id": 110,
+      "Titulo": "Brida",
+      "Autor": "Paulo Coelho",
+      "ISBN": null,
+      "Anio": 1990,
+      "Prestado": false
+    },
+    {
+      "Id": 111,
+      "Titulo": "Harry Potter y la piedra filosofal",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 1997,
+      "Prestado": false
+    },
+    {
+      "Id": 112,
+      "Titulo": "Harry Potter y la cámara secreta",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 1998,
+      "Prestado": false
+    },
+    {
+      "Id": 113,
+      "Titulo": "Harry Potter y el prisionero de Azkaban",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 1999,
+      "Prestado": false
+    },
+    {
+      "Id": 114,
+      "Titulo": "Harry Potter y el cáliz de fuego",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2000,
+      "Prestado": false
+    },
+    {
+      "Id": 115,
+      "Titulo": "Harry Potter y la orden del fénix",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2003,
+      "Prestado": false
+    },
+    {
+      "Id": 116,
+      "Titulo": "Harry Potter y el misterio del príncipe",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2005,
+      "Prestado": false
+    },
+    {
+      "Id": 117,
+      "Titulo": "Harry Potter y las reliquias de la muerte",
+      "Autor": "J.K. Rowling",
+      "ISBN": null,
+      "Anio": 2007,
+      "Prestado": false
+    },
+    {
+      "Id": 118,
+      "Titulo": "El señor de los anillos: La comunidad del anillo",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1954,
+      "Prestado": false
+    },
+    {
+      "Id": 119,
+      "Titulo": "El señor de los anillos: Las dos torres",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1954,
+      "Prestado": false
+    },
+    {
+      "Id": 120,
+      "Titulo": "El señor de los anillos: El retorno del rey",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1955,
+      "Prestado": false
+    },
+    {
+      "Id": 121,
+      "Titulo": "El Hobbit",
+      "Autor": "J.R.R. Tolkien",
+      "ISBN": null,
+      "Anio": 1937,
+      "Prestado": false
+    },
+    {
+      "Id": 122,
+      "Titulo": "La rueda del tiempo: El ojo del mundo",
+      "Autor": "Robert Jordan",
+      "ISBN": null,
+      "Anio": 1990,
+      "Prestado": false
+    },
+    {
+      "Id": 123,
+      "Titulo": "Canción de hielo y fuego: Juego de tronos",
+      "Autor": "George R.R. Martin",
+      "ISBN": null,
+      "Anio": 1996,
+      "Prestado": false
+    },
+    {
+      "Id": 124,
+      "Titulo": "Canción de hielo y fuego: Choque de reyes",
+      "Autor": "George R.R. Martin",
+      "ISBN": null,
+      "Anio": 1998,
+      "Prestado": false
+    },
+    {
+      "Id": 125,
+      "Titulo": "Canción de hielo y fuego: Tormenta de espadas",
+      "Autor": "George R.R. Martin",
+      "ISBN": null,
+      "Anio": 2000,
+      "Prestado": false
+    },
+    {
+      "Id": 126,
+      "Titulo": "Canción de hielo y fuego: Festín de cuervos",
+      "Autor": "George R.R. Martin",
+      "ISBN": null,
+      "Anio": 2005,
+      "Prestado": false
+    },
+    {
+      "Id": 127,
+      "Titulo": "Canción de hielo y fuego: Danza de dragones",
+      "Autor": "George R.R. Martin",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 128,
+      "Titulo": "Los juegos del hambre",
+      "Autor": "Suzanne Collins",
+      "ISBN": null,
+      "Anio": 2008,
+      "Prestado": false
+    },
+    {
+      "Id": 129,
+      "Titulo": "En llamas",
+      "Autor": "Suzanne Collins",
+      "ISBN": null,
+      "Anio": 2009,
+      "Prestado": false
+    },
+    {
+      "Id": 130,
+      "Titulo": "Sinsajo",
+      "Autor": "Suzanne Collins",
+      "ISBN": null,
+      "Anio": 2010,
+      "Prestado": false
+    },
+    {
+      "Id": 131,
+      "Titulo": "Divergente",
+      "Autor": "Veronica Roth",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 132,
+      "Titulo": "Insurgente",
+      "Autor": "Veronica Roth",
+      "ISBN": null,
+      "Anio": 2012,
+      "Prestado": false
+    },
+    {
+      "Id": 133,
+      "Titulo": "Leal",
+      "Autor": "Veronica Roth",
+      "ISBN": null,
+      "Anio": 2013,
+      "Prestado": false
+    },
+    {
+      "Id": 134,
+      "Titulo": "Crepúsculo",
+      "Autor": "Stephenie Meyer",
+      "ISBN": null,
+      "Anio": 2005,
+      "Prestado": false
+    },
+    {
+      "Id": 135,
+      "Titulo": "Luna nueva",
+      "Autor": "Stephenie Meyer",
+      "ISBN": null,
+      "Anio": 2006,
+      "Prestado": false
+    },
+    {
+      "Id": 136,
+      "Titulo": "Eclipse",
+      "Autor": "Stephenie Meyer",
+      "ISBN": null,
+      "Anio": 2007,
+      "Prestado": false
+    },
+    {
+      "Id": 137,
+      "Titulo": "Amanecer",
+      "Autor": "Stephenie Meyer",
+      "ISBN": null,
+      "Anio": 2008,
+      "Prestado": false
+    },
+    {
+      "Id": 138,
+      "Titulo": "It",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 1986,
+      "Prestado": false
+    },
+    {
+      "Id": 139,
+      "Titulo": "El resplandor",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 1977,
+      "Prestado": false
+    },
+    {
+      "Id": 140,
+      "Titulo": "Carrie",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 1974,
+      "Prestado": false
+    },
+    {
+      "Id": 141,
+      "Titulo": "Misery",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 1987,
+      "Prestado": false
+    },
+    {
+      "Id": 142,
+      "Titulo": "Doctor Sueño",
+      "Autor": "Stephen King",
+      "ISBN": null,
+      "Anio": 2013,
+      "Prestado": false
+    },
+    {
+      "Id": 143,
+      "Titulo": "El psicoanalista",
+      "Autor": "John Katzenbach",
+      "ISBN": null,
+      "Anio": 2002,
+      "Prestado": false
+    },
+    {
+      "Id": 144,
+      "Titulo": "Un final perfecto",
+      "Autor": "John Katzenbach",
+      "ISBN": null,
+      "Anio": 2012,
+      "Prestado": false
+    },
+    {
+      "Id": 145,
+      "Titulo": "La ladrona de libros",
+      "Autor": "Markus Zusak",
+      "ISBN": null,
+      "Anio": 2005,
+      "Prestado": false
+    },
+    {
+      "Id": 146,
+      "Titulo": "El niño con el pijama de rayas",
+      "Autor": "John Boyne",
+      "ISBN": null,
+      "Anio": 2006,
+      "Prestado": false
+    },
+    {
+      "Id": 147,
+      "Titulo": "Wonder",
+      "Autor": "R.J. Palacio",
+      "ISBN": null,
+      "Anio": 2012,
+      "Prestado": false
+    },
+    {
+      "Id": 148,
+      "Titulo": "Bajo la misma estrella",
+      "Autor": "John Green",
+      "ISBN": null,
+      "Anio": 2012,
+      "Prestado": false
+    },
+    {
+      "Id": 149,
+      "Titulo": "Ciudades de papel",
+      "Autor": "John Green",
+      "ISBN": null,
+      "Anio": 2008,
+      "Prestado": false
+    },
+    {
+      "Id": 150,
+      "Titulo": "¿Quién se ha llevado mi queso?",
+      "Autor": "Spencer Johnson",
+      "ISBN": null,
+      "Anio": 1998,
+      "Prestado": false
+    },
+    {
+      "Id": 151,
+      "Titulo": "Padre rico, padre pobre",
+      "Autor": "Robert Kiyosaki",
+      "ISBN": null,
+      "Anio": 1997,
+      "Prestado": false
+    },
+    {
+      "Id": 152,
+      "Titulo": "El hombre más rico de Babilonia",
+      "Autor": "George S. Clason",
+      "ISBN": null,
+      "Anio": 1926,
+      "Prestado": false
+    },
+    {
+      "Id": 153,
+      "Titulo": "Hábitos atómicos",
+      "Autor": "James Clear",
+      "ISBN": null,
+      "Anio": 2018,
+      "Prestado": false
+    },
+    {
+      "Id": 154,
+      "Titulo": "Los 7 hábitos de la gente altamente efectiva",
+      "Autor": "Stephen R. Covey",
+      "ISBN": null,
+      "Anio": 1989,
+      "Prestado": false
+    },
+    {
+      "Id": 155,
+      "Titulo": "Piense y hágase rico",
+      "Autor": "Napoleon Hill",
+      "ISBN": null,
+      "Anio": 1937,
+      "Prestado": false
+    },
+    {
+      "Id": 156,
+      "Titulo": "El poder del ahora",
+      "Autor": "Eckhart Tolle",
+      "ISBN": null,
+      "Anio": 1997,
+      "Prestado": false
+    },
+    {
+      "Id": 157,
+      "Titulo": "Cómo ganar amigos e influir sobre las personas",
+      "Autor": "Dale Carnegie",
+      "ISBN": null,
+      "Anio": 1936,
+      "Prestado": false
+    },
+    {
+      "Id": 158,
+      "Titulo": "El monje que vendió su Ferrari",
+      "Autor": "Robin Sharma",
+      "ISBN": null,
+      "Anio": 1997,
+      "Prestado": false
+    },
+    {
+      "Id": 159,
+      "Titulo": "La semana laboral de 4 horas",
+      "Autor": "Tim Ferriss",
+      "ISBN": null,
+      "Anio": 2007,
+      "Prestado": false
+    },
+    {
+      "Id": 160,
+      "Titulo": "El arte de la guerra",
+      "Autor": "Sun Tzu",
+      "ISBN": null,
+      "Anio": -500,
+      "Prestado": false
+    },
+    {
+      "Id": 161,
+      "Titulo": "El príncipe",
+      "Autor": "Nicolás Maquiavelo",
+      "ISBN": null,
+      "Anio": 1532,
+      "Prestado": false
+    },
+    {
+      "Id": 162,
+      "Titulo": "Meditaciones",
+      "Autor": "Marco Aurelio",
+      "ISBN": null,
+      "Anio": 180,
+      "Prestado": false
+    },
+    {
+      "Id": 163,
+      "Titulo": "La república",
+      "Autor": "Platón",
+      "ISBN": null,
+      "Anio": -380,
+      "Prestado": false
+    },
+    {
+      "Id": 164,
+      "Titulo": "Ética a Nicómaco",
+      "Autor": "Aristóteles",
+      "ISBN": null,
+      "Anio": -340,
+      "Prestado": false
+    },
+    {
+      "Id": 165,
+      "Titulo": "Más allá del bien y del mal",
+      "Autor": "Friedrich Nietzsche",
+      "ISBN": null,
+      "Anio": 1886,
+      "Prestado": false
+    },
+    {
+      "Id": 166,
+      "Titulo": "Así habló Zaratustra",
+      "Autor": "Friedrich Nietzsche",
+      "ISBN": null,
+      "Anio": 1883,
+      "Prestado": false
+    },
+    {
+      "Id": 167,
+      "Titulo": "El origen de las especies",
+      "Autor": "Charles Darwin",
+      "ISBN": null,
+      "Anio": 1859,
+      "Prestado": false
+    },
+    {
+      "Id": 168,
+      "Titulo": "Breve historia del tiempo",
+      "Autor": "Stephen Hawking",
+      "ISBN": null,
+      "Anio": 1988,
+      "Prestado": false
+    },
+    {
+      "Id": 169,
+      "Titulo": "Cosmos",
+      "Autor": "Carl Sagan",
+      "ISBN": null,
+      "Anio": 1980,
+      "Prestado": false
+    },
+    {
+      "Id": 170,
+      "Titulo": "El gen egoísta",
+      "Autor": "Richard Dawkins",
+      "ISBN": null,
+      "Anio": 1976,
+      "Prestado": false
+    },
+    {
+      "Id": 171,
+      "Titulo": "El universo elegante",
+      "Autor": "Brian Greene",
+      "ISBN": null,
+      "Anio": 1999,
+      "Prestado": false
+    },
+    {
+      "Id": 172,
+      "Titulo": "Los pilares de la tierra",
+      "Autor": "Ken Follett",
+      "ISBN": null,
+      "Anio": 1989,
+      "Prestado": false
+    },
+    {
+      "Id": 173,
+      "Titulo": "Un mundo sin fin",
+      "Autor": "Ken Follett",
+      "ISBN": null,
+      "Anio": 2007,
+      "Prestado": false
+    },
+    {
+      "Id": 174,
+      "Titulo": "La catedral del mar",
+      "Autor": "Ildefonso Falcones",
+      "ISBN": null,
+      "Anio": 2006,
+      "Prestado": false
+    },
+    {
+      "Id": 175,
+      "Titulo": "El médico",
+      "Autor": "Noah Gordon",
+      "ISBN": null,
+      "Anio": 1986,
+      "Prestado": false
+    },
+    {
+      "Id": 176,
+      "Titulo": "Shōgun",
+      "Autor": "James Clavell",
+      "ISBN": null,
+      "Anio": 1975,
+      "Prestado": false
+    },
+    {
+      "Id": 177,
+      "Titulo": "Memorias de una geisha",
+      "Autor": "Arthur Golden",
+      "ISBN": null,
+      "Anio": 1997,
+      "Prestado": false
+    },
+    {
+      "Id": 178,
+      "Titulo": "El diario de Ana Frank",
+      "Autor": "Ana Frank",
+      "ISBN": null,
+      "Anio": 1947,
+      "Prestado": false
+    },
+    {
+      "Id": 179,
+      "Titulo": "Siddhartha",
+      "Autor": "Hermann Hesse",
+      "ISBN": null,
+      "Anio": 1922,
+      "Prestado": false
+    },
+    {
+      "Id": 180,
+      "Titulo": "Demian",
+      "Autor": "Hermann Hesse",
+      "ISBN": null,
+      "Anio": 1919,
+      "Prestado": false
+    },
+    {
+      "Id": 181,
+      "Titulo": "El lobo estepario",
+      "Autor": "Hermann Hesse",
+      "ISBN": null,
+      "Anio": 1927,
+      "Prestado": false
+    },
+    {
+      "Id": 182,
+      "Titulo": "Tokio Blues",
+      "Autor": "Haruki Murakami",
+      "ISBN": null,
+      "Anio": 1987,
+      "Prestado": false
+    },
+    {
+      "Id": 183,
+      "Titulo": "Kafka en la orilla",
+      "Autor": "Haruki Murakami",
+      "ISBN": null,
+      "Anio": 2002,
+      "Prestado": false
+    },
+    {
+      "Id": 184,
+      "Titulo": "1Q84",
+      "Autor": "Haruki Murakami",
+      "ISBN": null,
+      "Anio": 2009,
+      "Prestado": false
+    },
+    {
+      "Id": 185,
+      "Titulo": "El nombre del viento",
+      "Autor": "Patrick Rothfuss",
+      "ISBN": null,
+      "Anio": 2007,
+      "Prestado": false
+    },
+    {
+      "Id": 186,
+      "Titulo": "El temor de un hombre sabio",
+      "Autor": "Patrick Rothfuss",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 187,
+      "Titulo": "El problema de los tres cuerpos",
+      "Autor": "Cixin Liu",
+      "ISBN": null,
+      "Anio": 2006,
+      "Prestado": false
+    },
+    {
+      "Id": 188,
+      "Titulo": "El bosque oscuro",
+      "Autor": "Cixin Liu",
+      "ISBN": null,
+      "Anio": 2008,
+      "Prestado": false
+    },
+    {
+      "Id": 189,
+      "Titulo": "El fin de la muerte",
+      "Autor": "Cixin Liu",
+      "ISBN": null,
+      "Anio": 2010,
+      "Prestado": false
+    },
+    {
+      "Id": 190,
+      "Titulo": "Ready Player One",
+      "Autor": "Ernest Cline",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 191,
+      "Titulo": "El marciano",
+      "Autor": "Andy Weir",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 192,
+      "Titulo": "La chica del tren",
+      "Autor": "Paula Hawkins",
+      "ISBN": null,
+      "Anio": 2015,
+      "Prestado": false
+    },
+    {
+      "Id": 193,
+      "Titulo": "Perdida",
+      "Autor": "Gillian Flynn",
+      "ISBN": null,
+      "Anio": 2012,
+      "Prestado": false
+    },
+    {
+      "Id": 194,
+      "Titulo": "La sombra del viento",
+      "Autor": "Carlos Ruiz Zafón",
+      "ISBN": null,
+      "Anio": 2001,
+      "Prestado": false
+    },
+    {
+      "Id": 195,
+      "Titulo": "El juego del ángel",
+      "Autor": "Carlos Ruiz Zafón",
+      "ISBN": null,
+      "Anio": 2008,
+      "Prestado": false
+    },
+    {
+      "Id": 196,
+      "Titulo": "El prisionero del cielo",
+      "Autor": "Carlos Ruiz Zafón",
+      "ISBN": null,
+      "Anio": 2011,
+      "Prestado": false
+    },
+    {
+      "Id": 197,
+      "Titulo": "El laberinto de los espíritus",
+      "Autor": "Carlos Ruiz Zafón",
+      "ISBN": null,
+      "Anio": 2016,
+      "Prestado": false
+    },
+    {
+      "Id": 198,
+      "Titulo": "La casa de los espíritus",
+      "Autor": "Isabel Allende",
+      "ISBN": null,
+      "Anio": 1982,
+      "Prestado": false
+    },
+    {
+      "Id": 199,
+      "Titulo": "De amor y de sombra",
+      "Autor": "Isabel Allende",
+      "ISBN": null,
+      "Anio": 1984,
+      "Prestado": false
+    },
+    {
+      "Id": 200,
+      "Titulo": "Eva Luna",
+      "Autor": "Isabel Allende",
+      "ISBN": null,
+      "Anio": 1987,
+      "Prestado": false
+    }
+  ],
+  "Prestamos": [
+    
+  ],
+  "Devueltos": [],
+  "Donaciones": [],
+  "Historial": [
+    
+  ]
+}
